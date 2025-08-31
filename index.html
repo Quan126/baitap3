@@ -76,20 +76,97 @@
 
 
     <h2>Câu 3: Tạo form Đánh giá sản phẩm</h2>
+    <p>Đánh giá chi tiết</p>
 
-
+    <form action="">
+        <label for="product">Tên sản phẩm:</label>
+        <br>
+        <input type="text" id="product" name="product">
+        <br>
+        <label for="rating">Đánh giá:</label>
+        <br>
+        <input type="radio" id="one-star" name="rating" value="1">
+        <label for="one-star">1 sao</label>
+        <br>
+        <input type="radio" id="two-star" name="rating" value="2">
+        <label for="two-star">2 sao</label>
+        <br>
+        <input type="radio" id="three-star" name="rating" value="3">
+        <label for="three-star">3 sao</label>
+        <br>
+        <input type="radio" id="four-star" name="rating" value="4">
+        <label for="four-star">4 sao</label>
+        <br>
+        <input type="radio" id="five-star" name="rating" value="5">
+        <label for="five-star">5 sao</label>
+        <br>
+        <label for="comments">Bình luận:</label>
+        <br>
+        <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+        <br>
+        <button type="button">Gửi đánh giá</button>
+    </form>
 
     <h2>Câu 4: Tạo form Liên hệ</h2>
-
-
+    <p>form liên hệ</p>
+    <form action="">
+        <label for="name">Họ tên:</label>
+        <br>
+        <input type="text" id="name" name="Full name">
+        <br>
+        <label for="email">Email:</label>
+        <br>
+        <input type="email" id="email" name="email">
+        <br>
+        <label for="message">Nội dung tin nhắn:</label>
+        <br>
+        <textarea id="message" name="message" rows="4" cols="50"></textarea>
+        <br>
+        <br>
+        <button type="button">Gửi</button>
+    </form> 
 
     <h2>Câu 5: Tạo form Đặt phòng khách sạn</h2>
-
-
+    <p>Đặt phòng khách sạn</p>
+    <form action="">
+        <label for="name">Họ tên:</label>
+        <br>
+        <input type="text" id="name" name="Full name">
+        <br>
+        <label for="email">Email:</label>
+        <br>
+        <input type="email" id="email" name="email">
+        <br>
+        <label for="checkin">Ngày nhận phòng:</label>
+        <br>
+        <input type="date" id="checkin" name="checkin">
+        <br>
+        <label for="checkout">Ngày trả phòng:</label>
+        <br>
+        <input type="date" id="checkout" name="checkout">
+        <br>
+        <label for="roomType">Loại phòng:</label>
+        <br>
+        <select name="roomType" id="roomType">
+            <option value="normal">Phòng thường</option>
+            <option value="VIP">Phòng VIP</option>
+            <option value="family">Phòng gia đình</option>
+        </select>
+        <br>
+        <label for="request">Yêu cầu đặc biệt:</label>
+        <br>
+        <textarea name="request" id="request"></textarea>
+        <br>
+        <br>
+        <button type="button">Đặt phòng</button>
 
     <h2>Câu 6: Tạo form Tìm kiếm</h2>
-
-
+    <p>Tìm kiếm</p>
+    <form action="">
+        <input type="text" id="search" name="search"
+        placeholder="Nhập từ khóa tìm kiếm...">
+        <label for="search"></label>
+        <button type="button">Tìm kiếm</button>
 
 </body>
 </html>
